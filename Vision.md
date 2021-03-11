@@ -1,0 +1,3 @@
+New York Buses is set to release our all-new website, allowing commuters to live-track their train, doing away with the stress of possibly missing their ride. Using MTA's API, we have built a comprehensive website for the people of Philadelphia to stay up to date with trains all over the city. Using our website, commuters will never have to miss another train again!
+
+Pitch: Long-distance traveling trains such as SEPTA regional rail can prove to be a bit unpredictable and can experience unexpected delays. With our mobile-friendly website, we will be taking advantage of the data provided by the Septa API to implement a tracker for the Regional Rail lines and other trains systems in Philadelphia.
